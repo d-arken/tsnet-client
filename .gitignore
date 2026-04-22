@@ -1,0 +1,20 @@
+# Build output
+/tsnet-client
+/bin/
+/out/
+/dist/
+
+# Go tooling
+*.test
+*.out
+coverage.txt
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Runtime state
+/tsnet-state/
+*.env
+!.env.example
